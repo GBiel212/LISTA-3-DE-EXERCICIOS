@@ -1,0 +1,7 @@
+C:\Users\sergi\source\repos\1-Valor- positivo\1-Valor- positivo\bin\Debug\1-Valor- positivo.exe.config
+C:\Users\sergi\source\repos\1-Valor- positivo\1-Valor- positivo\bin\Debug\1-Valor- positivo.exe
+C:\Users\sergi\source\repos\1-Valor- positivo\1-Valor- positivo\bin\Debug\1-Valor- positivo.pdb
+C:\Users\sergi\source\repos\1-Valor- positivo\1-Valor- positivo\obj\Debug\1-Valor- positivo.csproj.AssemblyReference.cache
+C:\Users\sergi\source\repos\1-Valor- positivo\1-Valor- positivo\obj\Debug\1-Valor- positivo.csproj.CoreCompileInputs.cache
+C:\Users\sergi\source\repos\1-Valor- positivo\1-Valor- positivo\obj\Debug\1-Valor- positivo.exe
+C:\Users\sergi\source\repos\1-Valor- positivo\1-Valor- positivo\obj\Debug\1-Valor- positivo.pdb
