@@ -1,0 +1,7 @@
+C:\Users\Usuario\source\repos\3-SEXO-F-OU-M\3-SEXO-F-OU-M\bin\Debug\3-SEXO-F-OU-M.exe.config
+C:\Users\Usuario\source\repos\3-SEXO-F-OU-M\3-SEXO-F-OU-M\bin\Debug\3-SEXO-F-OU-M.exe
+C:\Users\Usuario\source\repos\3-SEXO-F-OU-M\3-SEXO-F-OU-M\bin\Debug\3-SEXO-F-OU-M.pdb
+C:\Users\Usuario\source\repos\3-SEXO-F-OU-M\3-SEXO-F-OU-M\obj\Debug\3-SEXO-F-OU-M.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\3-SEXO-F-OU-M\3-SEXO-F-OU-M\obj\Debug\3-SEXO-F-OU-M.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\3-SEXO-F-OU-M\3-SEXO-F-OU-M\obj\Debug\3-SEXO-F-OU-M.exe
+C:\Users\Usuario\source\repos\3-SEXO-F-OU-M\3-SEXO-F-OU-M\obj\Debug\3-SEXO-F-OU-M.pdb
